@@ -1,0 +1,13 @@
+# Core Dependencies
+streamlit
+google-genai
+python-dotenv
+
+# Additional Utilities
+Pillow
+requests
+
+# Development (Optional)
+pytest
+black
+flake8
