@@ -375,7 +375,7 @@ This project is created for educational purposes.
 
 ## 👨‍💻 Author
 
-Created as a demonstration of OOP principles with modern AI integration.
+Designed and developed by Nazmul Islam to illustrate robust object-oriented programming principles alongside modern AI integration.
 
 ---
 
